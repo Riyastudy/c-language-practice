@@ -1,0 +1,41 @@
+#include<stdio.h>
+#include<conio.h.
+void main ()
+{
+int a,b,ch;
+clrscr();
+printf("1. addition\n");
+print("2. subtractio\n");
+printf("3. division\n");
+printf("4. multiplication\n");
+
+printf("enter choice: ");
+scanf("%d",&ch);
+
+printf("enter tow number:");
+scanf("%d%d",&a, &b);
+
+swich(ch)
+{
+case 1: 
+printf("result = %d",a+b);
+break;
+case 2:
+printf("result =%d",a-b);
+break;
+case 3:
+printf("result =%d",a%b);
+break;
+case 4:
+printf("result =%d",a*b);
+break;
+else
+printf("cannot divide by zero");
+break;
+defult:
+printf ("invalid choice");
+getch();
+}
+
+
+
